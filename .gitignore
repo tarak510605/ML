@@ -1,0 +1,8 @@
+preprocessed_data/
+combined_datasets/
+*.npy
+*.npz
+*.h5
+*.pkl
+__pycache__/
+.venv/
